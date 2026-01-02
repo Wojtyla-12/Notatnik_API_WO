@@ -1,0 +1,6 @@
+@Notatnik_API_WO_HostAddress = http://localhost:5239
+
+GET {{Notatnik_API_WO_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
